@@ -1,0 +1,18 @@
+GAN PDF Assignment Results
+--------------------------
+Roll number = 102303605
+a_r = 2.5
+b_r = 0.3
+
+Training Details:
+Epochs = 3000
+Batch size = 64
+
+Data Details:
+Number of real samples = 419509
+Number of generated samples = 5000
+
+Output Files:
+Histogram saved as pdf_histogram.png
+KDE plot saved as pdf_kde.png
+Generated samples saved as generated_samples.csv
